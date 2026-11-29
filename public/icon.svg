@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="108" fill="#0F294A"/>
+  <rect x="28" y="28" width="456" height="456" rx="88" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="4"/>
+  <!-- Lab Erlenmeyer Flask + Safety Shield -->
+  <path d="M214 118H298" stroke="#E0F2FE" stroke-width="20" stroke-linecap="round"/>
+  <path d="M226 118V204L142 354C133.5 369 144.3 388 161.6 388H350.4C367.7 388 378.5 369 370 354L286 204V118" stroke="#FFFFFF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M174 318H338L358 354C361.5 360.2 357 368 349.8 368H162.2C155 368 150.5 360.2 154 354L174 318Z" fill="#0284C7"/>
+  <!-- Safety Cross inside Flask -->
+  <path d="M256 266V302M238 284H274" stroke="#38BDF8" stroke-width="14" stroke-linecap="round"/>
+  <!-- GHS Diamond Accent Top Right -->
+  <rect x="356" y="102" width="54" height="54" rx="6" transform="rotate(45 383 129)" fill="#FFFFFF" stroke="#DC2626" stroke-width="10"/>
+</svg>

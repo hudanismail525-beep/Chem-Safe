@@ -1,0 +1,6 @@
+{
+  "name": "CHEM-SAFE — Lab Kimia SMAN 1 Malang",
+  "description": "Sistem Informasi Keselamatan Bahan Kimia Laboratorium berbasis GHS dan SDS/MSDS untuk siswa SMA Negeri 1 Malang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
