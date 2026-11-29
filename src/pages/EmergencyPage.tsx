@@ -6,6 +6,7 @@ import { getChemicalsByGhsCode } from '../data/chemicals';
 import { GhsCode } from '../types/chemical';
 import { GHSPictogram } from '../components/GHSPictogram';
 import { BulletList } from '../components/BulletList';
+import { ChemicalFormula } from '../components/ChemicalFormula';
 
 export const EmergencyPage: React.FC = () => {
   const [searchParams, setSearchParams] = useSearchParams();
@@ -233,7 +234,7 @@ export const EmergencyPage: React.FC = () => {
                         <div className="min-w-0">
                           <p className="font-semibold text-slate-900 truncate">{chem.name}</p>
                           <p className="font-mono text-[11px] text-slate-500 truncate">
-                            {chem.formula} · {chem.concentrationOrForm}
+                            <ChemicalFormula formula={chem.formula} /> · {chem.concentrationOrForm}
                           </p>
                         </div>
                         <ArrowRight className="w-3.5 h-3.5 shrink-0 text-slate-400" />

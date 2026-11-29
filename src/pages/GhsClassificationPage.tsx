@@ -6,6 +6,7 @@ import { getChemicalsByGhsCode } from '../data/chemicals';
 import { GhsCode } from '../types/chemical';
 import { GHSPictogram } from '../components/GHSPictogram';
 import { ChemicalCard } from '../components/ChemicalCard';
+import { normalizeChemicalSearch } from '../utils/formatFormula';
 
 const VALID_CODES = new Set<GhsCode>(GHS_CATEGORIES.map((c) => c.code));
 
@@ -37,13 +38,13 @@ export const GhsClassificationPage: React.FC = () => {
   const activeCategory = GHS_CATEGORY_MAP[selectedCode];
   const categoryChemicals = useMemo(() => {
     const list = getChemicalsByGhsCode(selectedCode);
-    const q = categoryQuery.trim().toLowerCase();
+    const q = normalizeChemicalSearch(categoryQuery.trim());
     if (!q) return list;
     return list.filter(
       (c) =>
-        c.name.toLowerCase().includes(q) ||
-        c.formula.toLowerCase().includes(q) ||
-        c.concentrationOrForm.toLowerCase().includes(q)
+        normalizeChemicalSearch(c.name).includes(q) ||
+        normalizeChemicalSearch(c.formula).includes(q) ||
+        normalizeChemicalSearch(c.concentrationOrForm).includes(q)
     );
   }, [selectedCode, categoryQuery]);
 

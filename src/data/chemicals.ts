@@ -379,7 +379,7 @@ const RAW_CHEMICALS: RawChemSeed[] = [
   },
   {
     id: 'kalsium-karbida',
-    name: 'Kalsium Karbida / CaC2',
+    name: 'Kalsium Karbida / CaC₂',
     formula: 'CaC2',
     concentrationOrForm: 'Padatan bongkahan reaktif air',
     physicalForm: 'Logam / Padatan Reaktif',
@@ -575,7 +575,7 @@ const RAW_CHEMICALS: RawChemSeed[] = [
   },
   {
     id: 'timbal-iv-oksida',
-    name: 'Timbal(IV) Oksida / PbO2',
+    name: 'Timbal(IV) Oksida / PbO₂',
     formula: 'PbO2',
     concentrationOrForm: 'Padatan serbuk cokelat tua',
     physicalForm: 'Padatan / Serbuk',
@@ -621,7 +621,7 @@ const RAW_CHEMICALS: RawChemSeed[] = [
   },
   {
     id: 'asam-sulfat-8m',
-    name: 'Asam Sulfat (H2SO4) 8 M',
+    name: 'Asam Sulfat (H₂SO₄) 8 M',
     formula: 'H2SO4',
     concentrationOrForm: '8 M (larutan)',
     physicalForm: 'Cairan / Larutan',
@@ -946,7 +946,7 @@ const RAW_CHEMICALS: RawChemSeed[] = [
   },
   {
     id: 'timah-klorida',
-    name: 'Timah Klorida / SnCl2',
+    name: 'Timah Klorida / SnCl₂',
     formula: 'SnCl2',
     concentrationOrForm: 'Padatan / kristal',
     physicalForm: 'Padatan / Serbuk',
@@ -956,7 +956,7 @@ const RAW_CHEMICALS: RawChemSeed[] = [
   },
   {
     id: 'tembaga-ii-klorida',
-    name: 'Tembaga(II) Klorida / CuCl2',
+    name: 'Tembaga(II) Klorida / CuCl₂',
     formula: 'CuCl2',
     concentrationOrForm: 'Padatan kristal',
     physicalForm: 'Padatan / Serbuk',
@@ -984,7 +984,7 @@ const RAW_CHEMICALS: RawChemSeed[] = [
   },
   {
     id: 'raksa-ii-klorida',
-    name: 'Raksa(II) Klorida / HgCl2',
+    name: 'Raksa(II) Klorida / HgCl₂',
     formula: 'HgCl2',
     concentrationOrForm: 'Padatan kristal putih',
     physicalForm: 'Padatan / Serbuk',
@@ -1054,7 +1054,7 @@ const RAW_CHEMICALS: RawChemSeed[] = [
   // === GHS06 ACUTE TOXICITY TAMBAHAN ===
   {
     id: 'raksa-ii-iodida',
-    name: 'Raksa(II) Iodida / HgI2',
+    name: 'Raksa(II) Iodida / HgI₂',
     formula: 'HgI2',
     concentrationOrForm: 'Padatan serbuk merah',
     physicalForm: 'Padatan / Serbuk',
@@ -1095,7 +1095,7 @@ const RAW_CHEMICALS: RawChemSeed[] = [
   // === GHS07 HARMFUL / IRRITANT & TERKAIT ===
   {
     id: 'iodium-kristal',
-    name: 'Iodium / I2 (Kristal)',
+    name: 'Iodium / I₂ (Kristal)',
     formula: 'I2',
     concentrationOrForm: 'Padatan kristal',
     physicalForm: 'Padatan / Serbuk',
@@ -1107,7 +1107,7 @@ const RAW_CHEMICALS: RawChemSeed[] = [
   },
   {
     id: 'iodium-resublimed',
-    name: 'Iodium / I2 (Resublimed)',
+    name: 'Iodium / I₂ (Resublimed)',
     formula: 'I2',
     concentrationOrForm: 'Kristal resublimed',
     physicalForm: 'Padatan / Serbuk',
@@ -1119,7 +1119,7 @@ const RAW_CHEMICALS: RawChemSeed[] = [
   },
   {
     id: 'iodium-larutan',
-    name: 'Iodium / I2 (Larutan)',
+    name: 'Iodium / I₂ (Larutan)',
     formula: 'I2 (aq)',
     concentrationOrForm: 'Larutan',
     physicalForm: 'Cairan / Larutan',
@@ -1271,7 +1271,7 @@ const RAW_CHEMICALS: RawChemSeed[] = [
   },
   {
     id: 'kalsium-klorida',
-    name: 'Kalsium Klorida / CaCl2',
+    name: 'Kalsium Klorida / CaCl₂',
     formula: 'CaCl2',
     concentrationOrForm: 'Padatan granul / serbuk',
     physicalForm: 'Padatan / Serbuk',
@@ -1335,7 +1335,7 @@ const RAW_CHEMICALS: RawChemSeed[] = [
   },
   {
     id: 'fehling-a',
-    name: 'Fehling A (Larutan CuSO4)',
+    name: 'Fehling A (Larutan CuSO₄)',
     formula: 'CuSO4 (aq)',
     concentrationOrForm: 'Larutan pereaksi Fehling A',
     physicalForm: 'Cairan / Larutan',
@@ -1354,7 +1354,7 @@ const RAW_CHEMICALS: RawChemSeed[] = [
   },
   {
     id: 'tembaga-i-oksida',
-    name: 'Tembaga(I) Oksida / Cu2O',
+    name: 'Tembaga(I) Oksida / Cu₂O',
     formula: 'Cu2O',
     concentrationOrForm: 'Padatan serbuk merah bata',
     physicalForm: 'Padatan / Serbuk',
@@ -1392,7 +1392,7 @@ const RAW_CHEMICALS: RawChemSeed[] = [
   },
   {
     id: 'mangan-iv-oksida',
-    name: 'Mangan(IV) Oksida / MnO2',
+    name: 'Mangan(IV) Oksida / MnO₂',
     formula: 'MnO2',
     concentrationOrForm: 'Padatan serbuk hitam',
     physicalForm: 'Padatan / Serbuk',
@@ -1741,7 +1741,7 @@ const RAW_CHEMICALS: RawChemSeed[] = [
     ghsCodes: ['Non-GHS'],
     shortHazardSummary: 'Tercatat sebagai Non-GHS; identitas senyawa pasti perlu cek fisik botol (MgSO₄ atau MgCl₂).',
     needsVerification: true,
-    verificationReason: 'Dokumen memberi catatan "(cek fisik MgSO4/MgCl2)" — perlu verifikasi fisik botol oleh laboran.',
+    verificationReason: 'Dokumen memberi catatan "(cek fisik MgSO₄/MgCl₂)" — perlu verifikasi fisik botol oleh laboran.',
   },
   {
     id: 'kalsium-karbonat',

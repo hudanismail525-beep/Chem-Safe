@@ -9,6 +9,8 @@ import {
   Users,
   Target,
   FileText,
+  HelpCircle,
+  ArrowRight,
 } from 'lucide-react';
 import { CHEMICALS } from '../data/chemicals';
 import { GHS_CATEGORIES, REFERENCE_MSDS_PDF_URL } from '../data/ghsCategories';
@@ -155,6 +157,177 @@ export const AboutPage: React.FC = () => {
           </dl>
         </section>
       </div>
+
+      {/* Petunjuk Penggunaan Website CHEM-SAFE */}
+      <section
+        id="petunjuk"
+        className="rounded-xl border border-slate-200 bg-white p-6 sm:p-8 scroll-mt-20"
+      >
+        <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <div className="flex items-center gap-2 text-[#0F294A]">
+              <HelpCircle className="w-5 h-5" />
+              <h2 className="text-xl font-bold">Petunjuk Penggunaan Website CHEM-SAFE</h2>
+            </div>
+            <p className="mt-1.5 text-sm text-slate-600">
+              Panduan langkah demi langkah bagi siswa, guru pembimbing, dan laboran dalam
+              menggunakan seluruh fitur CHEM-SAFE.
+            </p>
+          </div>
+        </div>
+
+        <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
+          <div className="rounded-lg border border-slate-200 bg-slate-50 p-4">
+            <h3 className="text-sm font-bold text-[#0F294A]">
+              01. Mengenali Simbol Bahaya GHS
+            </h3>
+            <ul className="mt-2 space-y-1.5 text-xs leading-relaxed text-slate-700 list-disc pl-4">
+              <li>
+                Buka menu <strong>Simbol GHS</strong> di bilah navigasi atas untuk melihat 9
+                kategori bahaya (GHS01–GHS09 dan Non-GHS).
+              </li>
+              <li>
+                Klik salah satu kartu simbol untuk menampilkan seluruh bahan kimia laboratorium
+                yang memiliki bahaya tersebut.
+              </li>
+              <li>
+                Bahan dengan lebih dari satu simbol bahaya akan muncul di semua kategori yang
+                relevan.
+              </li>
+            </ul>
+          </div>
+
+          <div className="rounded-lg border border-slate-200 bg-slate-50 p-4">
+            <h3 className="text-sm font-bold text-[#0F294A]">
+              02. Mencari &amp; Memfilter Bahan Kimia
+            </h3>
+            <ul className="mt-2 space-y-1.5 text-xs leading-relaxed text-slate-700 list-disc pl-4">
+              <li>
+                Buka menu <strong>Daftar Bahan</strong> atau gunakan kotak pencarian langsung di
+                halaman Beranda.
+              </li>
+              <li>
+                Ketik nama bahan (misalnya <em>Asam Sulfat</em>) atau rumus kimia (seperti{' '}
+                <span className="font-mono">H₂SO₄</span>, <span className="font-mono">KMnO₄</span>,{' '}
+                <span className="font-mono">NaOH</span>).
+              </li>
+              <li>
+                Gunakan filter kategori GHS, bentuk sediaan, pengurutan alfabetis, atau tampilan{' '}
+                <strong>Kartu / Tabel</strong>. Perhatikan label <em>Perlu Verifikasi</em> pada
+                bahan yang memerlukan pengecekan fisik oleh laboran.
+              </li>
+            </ul>
+          </div>
+
+          <div className="rounded-lg border border-slate-200 bg-slate-50 p-4">
+            <h3 className="text-sm font-bold text-[#0F294A]">
+              03. Membaca Detail Keselamatan, APD &amp; P3K
+            </h3>
+            <ul className="mt-2 space-y-1.5 text-xs leading-relaxed text-slate-700 list-disc pl-4">
+              <li>
+                Klik <strong>Lihat Detail</strong> pada salah satu bahan untuk membuka halaman
+                informasinya.
+              </li>
+              <li>
+                Gunakan tab <em>Klasifikasi &amp; Bahaya</em>,{' '}
+                <em>Pencegahan, APD &amp; Simpan</em>, <em>Pertolongan Pertama</em>, serta{' '}
+                <em>Tumpahan, Kebakaran &amp; SDS</em>.
+              </li>
+              <li>
+                Klik <strong>Cetak Informasi</strong> bila ingin mencetak lembar keselamatan, atau{' '}
+                <strong>Lihat Dokumen MSDS (PDF)</strong> untuk membuka sumber rujukan resmi.
+              </li>
+            </ul>
+          </div>
+
+          <div className="rounded-lg border border-slate-200 bg-slate-50 p-4">
+            <h3 className="text-sm font-bold text-[#0F294A]">
+              04. Membuat &amp; Memindai QR Code Botol Reagen
+            </h3>
+            <ul className="mt-2 space-y-1.5 text-xs leading-relaxed text-slate-700 list-disc pl-4">
+              <li>
+                Pada halaman detail bahan, klik tombol <strong>Tampilkan QR Code</strong>.
+              </li>
+              <li>
+                Pilih <strong>Tautan Halaman Detail</strong> (membuka halaman web langsung saat
+                dipindai) atau <strong>Teks Ringkas Offline</strong> (informasi utama terbaca
+                langsung oleh aplikasi pemindai tanpa internet).
+              </li>
+              <li>
+                Klik <strong>Unduh PNG</strong> atau <strong>Cetak QR</strong> untuk membuat stiker
+                label pada botol bahan kimia di laboratorium.
+              </li>
+            </ul>
+          </div>
+
+          <div className="rounded-lg border border-slate-200 bg-slate-50 p-4">
+            <h3 className="text-sm font-bold text-[#0F294A]">
+              05. Prosedur Penanganan Darurat
+            </h3>
+            <ul className="mt-2 space-y-1.5 text-xs leading-relaxed text-slate-700 list-disc pl-4">
+              <li>
+                Buka menu <strong>Darurat</strong> (atau tombol <strong>Prosedur Darurat</strong>{' '}
+                di pojok kanan atas) saat terjadi insiden praktikum.
+              </li>
+              <li>
+                Pilih kategori simbol bahaya yang tertera pada botol untuk membaca langkah cepat
+                penanganan kontak kulit/mata, terhirup/tertelan, serta pemadaman dan tumpahan.
+              </li>
+              <li>
+                Selalu segera lapor kepada guru pembimbing atau laboran saat terjadi paparan atau
+                tumpahan bahan berbahaya.
+              </li>
+            </ul>
+          </div>
+
+          <div className="rounded-lg border border-slate-200 bg-slate-50 p-4">
+            <h3 className="text-sm font-bold text-[#0F294A]">
+              06. Menggunakan Mode Offline &amp; Pemasangan Aplikasi (PWA)
+            </h3>
+            <ul className="mt-2 space-y-1.5 text-xs leading-relaxed text-slate-700 list-disc pl-4">
+              <li>
+                Setiap halaman bahan yang pernah dibuka otomatis tersimpan di penyimpanan perangkat
+                (IndexedDB).
+              </li>
+              <li>
+                Klik tombol <strong>Simpan Semua Data untuk Mode Offline</strong> di bawah ini
+                sebelum praktikum agar seluruh database tetap dapat dibuka meskipun sinyal internet
+                lemah.
+              </li>
+              <li>
+                Gunakan tombol <strong>Pasang Aplikasi</strong> bila tersedia di peramban untuk
+                menambahkan CHEM-SAFE ke layar utama perangkat.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="mt-5 flex flex-wrap gap-3">
+          <Link
+            to="/simbol-ghs"
+            className="inline-flex items-center gap-1.5 text-xs font-semibold text-sky-700 hover:text-[#0F294A]"
+          >
+            <span>Mulai dari Simbol Bahaya GHS</span>
+            <ArrowRight className="w-3.5 h-3.5" />
+          </Link>
+          <span aria-hidden="true" className="text-slate-300">·</span>
+          <Link
+            to="/bahan"
+            className="inline-flex items-center gap-1.5 text-xs font-semibold text-sky-700 hover:text-[#0F294A]"
+          >
+            <span>Cari di Daftar Bahan Kimia</span>
+            <ArrowRight className="w-3.5 h-3.5" />
+          </Link>
+          <span aria-hidden="true" className="text-slate-300">·</span>
+          <Link
+            to="/darurat"
+            className="inline-flex items-center gap-1.5 text-xs font-semibold text-sky-700 hover:text-[#0F294A]"
+          >
+            <span>Lihat Panduan Darurat</span>
+            <ArrowRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
+      </section>
 
       {/* Offline & PWA Cache Management Panel */}
       <section className="rounded-xl border border-slate-200 bg-white p-6 sm:p-8">

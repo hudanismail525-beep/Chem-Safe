@@ -21,6 +21,7 @@ import { useOnlineStatus } from '../hooks/useOnlineStatus';
 import { GHSPictogram } from '../components/GHSPictogram';
 import { ChemicalQrModal } from '../components/ChemicalQrModal';
 import { BulletList } from '../components/BulletList';
+import { ChemicalFormula } from '../components/ChemicalFormula';
 
 type DetailTab = 'bahaya' | 'pencegahan' | 'p3k' | 'darurat-sds';
 
@@ -154,7 +155,9 @@ export const ChemicalDetailPage: React.FC = () => {
             <div className="pt-1 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-slate-700">
               <span>
                 Rumus Kimia:{' '}
-                <strong className="font-mono text-[#0F294A]">{chemical.formula}</strong>
+                <strong className="font-mono text-[#0F294A]">
+                  <ChemicalFormula formula={chemical.formula} />
+                </strong>
               </span>
               <span aria-hidden="true" className="text-slate-300">
                 |

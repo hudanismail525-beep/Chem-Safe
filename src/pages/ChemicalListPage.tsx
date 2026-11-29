@@ -13,6 +13,8 @@ import { GHS_CATEGORIES } from '../data/ghsCategories';
 import { GhsCode, PhysicalForm } from '../types/chemical';
 import { ChemicalCard } from '../components/ChemicalCard';
 import { GHSPictogram } from '../components/GHSPictogram';
+import { ChemicalFormula } from '../components/ChemicalFormula';
+import { normalizeChemicalSearch } from '../utils/formatFormula';
 
 type SortOption = 'name-asc' | 'name-desc' | 'hazards-desc';
 type ViewMode = 'grid' | 'table';
@@ -64,7 +66,7 @@ export const ChemicalListPage: React.FC = () => {
   };
 
   const filteredChemicals = useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const q = normalizeChemicalSearch(query.trim());
 
     const filtered = CHEMICALS.filter((chem) => {
       if (selectedGhs !== 'Semua' && !chem.ghsCodes.includes(selectedGhs)) {
@@ -77,9 +79,9 @@ export const ChemicalListPage: React.FC = () => {
         return false;
       }
       if (q) {
-        const matchName = chem.name.toLowerCase().includes(q);
-        const matchFormula = chem.formula.toLowerCase().includes(q);
-        const matchForm = chem.concentrationOrForm.toLowerCase().includes(q);
+        const matchName = normalizeChemicalSearch(chem.name).includes(q);
+        const matchFormula = normalizeChemicalSearch(chem.formula).includes(q);
+        const matchForm = normalizeChemicalSearch(chem.concentrationOrForm).includes(q);
         if (!matchName && !matchFormula && !matchForm) {
           return false;
         }
@@ -345,7 +347,9 @@ export const ChemicalListPage: React.FC = () => {
                       </p>
                     )}
                   </td>
-                  <td className="px-4 py-3 font-mono text-xs text-[#0F294A]">{chem.formula}</td>
+                  <td className="px-4 py-3 font-mono text-xs text-[#0F294A]">
+                    <ChemicalFormula formula={chem.formula} />
+                  </td>
                   <td className="px-4 py-3 text-xs text-slate-600">
                     {chem.concentrationOrForm}
                   </td>

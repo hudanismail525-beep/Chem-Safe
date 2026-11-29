@@ -3,6 +3,8 @@ import QRCode from 'qrcode';
 import { Download, Printer, X, Copy, Check, ExternalLink } from 'lucide-react';
 import { ChemicalProduct } from '../types/chemical';
 import { GHS_CATEGORY_MAP } from '../data/ghsCategories';
+import { ChemicalFormula } from './ChemicalFormula';
+import { formatFormulaToUnicode } from '../utils/formatFormula';
 
 interface ChemicalQrModalProps {
   chemical: ChemicalProduct;
@@ -37,11 +39,13 @@ export const ChemicalQrModal: React.FC<ChemicalQrModalProps> = ({
       .map((code) => `${code}: ${GHS_CATEGORY_MAP[code].focusEmergency}`)
       .join(' | ') || 'Gunakan APD standar lab';
 
+  const formattedFormula = formatFormulaToUnicode(chemical.formula);
+
   const offlineTextPayload = [
     'CHEM-SAFE | Lab Kimia SMAN 1 Malang',
     `ID: ${chemical.qrCodeId}`,
     `Bahan: ${chemical.name}`,
-    `Rumus: ${chemical.formula}`,
+    `Rumus: ${formattedFormula}`,
     `Sediaan: ${chemical.concentrationOrForm}`,
     `Simbol GHS: ${chemical.ghsCodes.join(', ')}`,
     `Bahaya: ${chemical.shortHazardSummary}`,
@@ -120,7 +124,7 @@ export const ChemicalQrModal: React.FC<ChemicalQrModalProps> = ({
 
     ctx.fillStyle = '#334155';
     ctx.font = '18px monospace';
-    ctx.fillText(`Rumus: ${chemical.formula}`, 32, 654);
+    ctx.fillText(`Rumus: ${formattedFormula}`, 32, 654);
 
     ctx.fillStyle = '#475569';
     ctx.font = '16px sans-serif';
@@ -240,7 +244,7 @@ export const ChemicalQrModal: React.FC<ChemicalQrModalProps> = ({
             {chemical.qrCodeId}
           </p>
           <p className="mt-1 text-xs text-slate-600">
-            {chemical.formula} · {chemical.concentrationOrForm}
+            <ChemicalFormula formula={chemical.formula} className="font-mono font-medium text-[#0F294A]" /> · {chemical.concentrationOrForm}
           </p>
           <p className="mt-1 text-xs font-medium text-red-700">
             {chemical.ghsCodes.join(' · ')}

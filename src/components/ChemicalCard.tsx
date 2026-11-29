@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, AlertTriangle } from 'lucide-react';
 import { ChemicalProduct } from '../types/chemical';
 import { GHSPictogram } from './GHSPictogram';
+import { ChemicalFormula } from './ChemicalFormula';
 
 interface ChemicalCardProps {
   chemical: ChemicalProduct;
@@ -20,7 +21,10 @@ export const ChemicalCard: React.FC<ChemicalCardProps> = ({ chemical }) => {
               </Link>
             </h3>
             <p className="mt-1 text-xs text-slate-600">
-              <span className="font-mono font-medium text-[#0F294A]">{chemical.formula}</span>
+              <ChemicalFormula
+                formula={chemical.formula}
+                className="font-mono font-medium text-[#0F294A]"
+              />
               <span aria-hidden="true" className="mx-1.5 text-slate-400">·</span>
               <span>{chemical.concentrationOrForm}</span>
             </p>
